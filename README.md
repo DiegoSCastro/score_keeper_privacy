@@ -42,7 +42,23 @@ Score Keeper Pro is optional. The payment is processed by the **app store** you 
 
 It never receives your name or your scores. See the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy).
 
-## 5. Deleting Your Data
+## 5. Usage and Crash Data (Google Firebase)
+
+To learn which games and features people use and why the app closes unexpectedly, the app uses **Google Analytics for Firebase** and **Firebase Crashlytics**. They receive:
+
+- Events from a fixed list, such as a game being started or finished, with the type of game (for example, bowling) and the number of sides
+- For a crash or an error: its type, the point in the code, and the state of the device at that moment
+- Random identifiers created for this installation of the app
+- Basic technical information, such as device model, system version, app version, language and country or approximate region
+
+They **never receive** the names, scores or custom game names you type. This information is not used for ads, and the advertising identifier is not included.
+
+You can turn this off at any time in **Settings → Send usage and crash data**. Turning it off stops the collection, resets the analytics identifier and deletes crash reports that were not sent yet. In the European Economic Area, the United Kingdom and Switzerland it starts **off**, and nothing is sent unless you turn it on.
+
+- [Privacy and security in Firebase](https://firebase.google.com/support/privacy)
+- [Google's Privacy Policy](https://policies.google.com/privacy)
+
+## 6. Deleting Your Data
 
 - **One game:** delete it in the score book.
 - **Every game:** **Settings → Delete all games** removes every game, with the names and statistics, in the free version too.
@@ -51,23 +67,23 @@ It never receives your name or your scores. See the [RevenueCat Privacy Policy](
 
 Deleting the app **does not cancel a subscription**. Cancel it in the subscription settings of your app store.
 
-## 6. Your Rights
+## 7. Your Rights
 
 Depending on where you live, you may have the right to access, correct or delete your information, to object to its use, and to withdraw your consent. To use these rights, write to us. You may also complain to your local data protection authority.
 
-## 7. Security
+## 8. Security
 
 Your games are kept in the private storage of the app. Information sent to the services above is encrypted in transit.
 
-## 8. Children's Privacy
+## 9. Children's Privacy
 
 The app is not directed to children under the age of 13, and we do not knowingly collect personal information from them. If you believe a child has provided us with information, contact us and we will delete it.
 
-## 9. Changes to This Privacy Policy
+## 10. Changes to This Privacy Policy
 
 We may update this policy to reflect changes in the app or in legal requirements. The date at the top shows the latest version.
 
-## 10. Contact Us
+## 11. Contact Us
 
 **Diego de Souza Castro**  
 Email: [omegadiegocastro@gmail.com](mailto:omegadiegocastro@gmail.com)
